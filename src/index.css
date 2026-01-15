@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700;800;900&display=swap");
+
+@theme {
+    /* Colors from Figma design */
+    --color-bg-primary: #111214;
+    --color-bg-card: rgba(255, 255, 255, 0.05);
+    --color-bg-card-inner: rgba(255, 255, 255, 0.1);
+    --color-accent-green: #abfa5c;
+    --color-accent-red: #fa5c5c;
+    --color-text-primary: #ffffff;
+    --color-text-secondary: rgba(255, 255, 255, 0.6);
+    --color-text-muted: rgba(255, 255, 255, 0.25);
+    --color-border: rgba(255, 255, 255, 0.2);
+
+    /* Border radius */
+    --radius-sm: 12px;
+    --radius-md: 20px;
+    --radius-lg: 24px;
+    --radius-xl: 32px;
+
+    /* Font family */
+    --font-sans: "Lato", sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    width: 100%;
+    font-family: var(--font-sans);
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
